@@ -11,7 +11,7 @@ Microtar
 ---------
 The tar program is a simple archive program for Elf-DOS based on the [microtar](https://github.com/rxi/microtar) lightweight tar library.  The microtar library is an ANSI C library and was modified for use with [Elf-DOS](https://github.com/arhefner/ELF-DOS) and compiled with the [ELFC](https://github.com/fourstix/ELFC) C compiler.
 
-The Elf-DOS version of tar can be used to list, create or extract archive files.  The Elf-DOS version of tar ignores special files, such as sub-directories, hidden files and system files, and does not support recursion.
+The Elf-DOS version of tar can be used to list, create or extract archive files.  The Elf-DOS version of tar ignores special files, such as sub-directories, hidden files and system files, and does not support recursion. Elf-DOS tar only supports archives as files, and always requires an archive file name.
 
 Detailed information about the microtar lightweight tar library can be found at [Microtar Wikipage](https://deepwiki.com/rxi/microtar).
 
@@ -37,9 +37,9 @@ __Extract Archive:__ tar -x[v|f] *archive* [path]<br/>
 
 **Notes:**
 - The `t`, `c` and `x` options cannot be combined.
-- Elf-DOS tar only supports archives of plain files.
-- The `f` option is always considered true, whether specified or not.
-- The `v` option will cause messages to be printed.
+- The `v` option will cause progress messages to be printed.
+- The `f` (file archive) option is always considered as true, whether specified or not.
+- Elf-DOS tar always requires an archive file name to be specified.
 - All command functions require the name of the archive file immediately after the options.
 - The create function must have an argument after the archive name consisting of either an asterisk `*`, a directory *path* or a list of files.
 - The `*` argument represents all files int the current directory.
