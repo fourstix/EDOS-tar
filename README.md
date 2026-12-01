@@ -59,61 +59,61 @@ Repository Contents
 * **/bin/**  -- Binary file for Elf-DOS tar.
   * tar -- Binary file for tar archive program.
 
-  License Information
-  -------------------
+License Information
+-------------------
 
-  This code is public domain under the MIT License, but please buy me a beverage if you use this and we meet someday (Beerware).
+This code is public domain under the MIT License, but please buy me a beverage if you use this and we meet someday (Beerware).
 
-  References to any products, programs or services do not imply
-  that they will be available in all countries in which their respective owner operates.
+References to any products, programs or services do not imply
+that they will be available in all countries in which their respective owner operates.
 
-  Any company, product, or services names may be trademarks or services marks of others.
+Any company, product, or services names may be trademarks or services marks of others.
 
-  All libraries used in this code are copyright their respective authors.
+All libraries used in this code are copyright their respective authors.
 
-  This code is based on the Microtar lightweight tar lirary written by rxi and the Elf-DOS code libraries written by Tony Hefner.
+This code is based on the Microtar lightweight tar lirary written by rxi and the Elf-DOS code libraries written by Tony Hefner.
 
-  Microtar Lightweight Tar Library
-  Copyright (c) 2017 rxi
+Microtar Lightweight Tar Library
+Copyright (c) 2017 rxi
 
-  Elf-DOS Operating System<br/>
-  Copyright (c) 2026 by Tony Hefner.
+Elf-DOS Operating System<br/>
+Copyright (c) 2026 by Tony Hefner.
 
-  ELFC 1802 C Compiler<br/>
-  Copyright (c) 2026 by Gaston Williams
+ELFC 1802 C Compiler<br/>
+Copyright (c) 2026 by Gaston Williams
 
-  The Pico/Elf Microcomputer Hardware<br/>
-  Copyright (c) 2020-2026 by Mike Riley
+The Pico/Elf Microcomputer Hardware<br/>
+Copyright (c) 2020-2026 by Mike Riley
 
-  The 1802-Mini Microcomputer Hardware<br/>
-  Copyright (c) 2020-2026 by David Madole.
+The 1802-Mini Microcomputer Hardware<br/>
+Copyright (c) 2020-2026 by David Madole.
 
-  SBC1802 Cosmac MicroSystem Hardware<br/>
-  Copyright (C) 2021-2026 by Spare Time Gizmos.
+SBC1802 Cosmac MicroSystem Hardware<br/>
+Copyright (C) 2021-2026 by Spare Time Gizmos.
 
-  AVI ELF II Rev D Microcomputer Hardware<br/>
-  Copyright 2022-2026 by Josh Bensadon, Andrew Wassan, et al.
+AVI ELF II Rev D Microcomputer Hardware<br/>
+Copyright 2022-2026 by Josh Bensadon, Andrew Wassan, et al.
 
-  Many thanks to the original authors for making their designs and code available as open source.
+Many thanks to the original authors for making their designs and code available as open source.
 
-  This code, firmware, and software is released under the [MIT License](http://opensource.org/licenses/MIT).
+This code, firmware, and software is released under the [MIT License](http://opensource.org/licenses/MIT).
 
-  The MIT License (MIT)
+The MIT License (MIT)
 
-  Copyright (c) 2026 by Gaston Williams
+Copyright (c) 2026 by Gaston Williams
 
-  Permission is hereby granted, free of charge, to any person obtaining a copy
-  of this software and associated documentation files (the "Software"), to deal
-  in the Software without restriction, including without limitation the rights
-  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-  copies of the Software, and to permit persons to whom the Software is
-  furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-  The above copyright notice and this permission notice shall be included in all
-  copies or substantial portions of the Software.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-  **THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-  SOFTWARE.**
+**THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.**
