@@ -73,7 +73,7 @@ All libraries used in this code are copyright their respective authors.
 
 This code is based on the Microtar lightweight tar lirary written by rxi and the Elf-DOS code libraries written by Tony Hefner.
 
-Microtar Lightweight Tar Library
+Microtar Lightweight Tar Library<br/>
 Copyright (c) 2017 rxi
 
 Elf-DOS Operating System<br/>
